@@ -1,0 +1,118 @@
+.div{
+    background-color: #93EA99;
+    width: 1728px;
+height: 1250px;
+border-radius: 14px;
+}
+.kichik{
+    width: 69px;
+height: 69px;
+padding-left: 60px;
+padding-top: 34px;
+}
+.katta{
+    display: flex;
+    gap: 55px;
+}
+.kichik4{
+padding-top: 43px;
+padding-left: 200px;
+
+}
+.kichik2{
+    display: flex;
+    gap: 55px;
+    width: 546px;
+    height: 69px;
+    margin-top: 57px;
+    margin-left: 595px;
+}
+.button1{
+    margin-top: 10px;
+}
+.box1{
+    font-size: x-large;
+    color: white;
+    padding-left: 60px;
+    padding-top: 232px; 
+}
+.box2{
+     color: white;
+    padding-left: 60px;
+
+}
+.button2{
+  margin-left: 65px;
+    width: 200px;
+    height: 65px;
+    border-radius: 15px;
+    text-align: center;
+    color: green;
+    font-size: x-large;
+}
+.box{
+    display: flex;
+}
+.box4{
+    padding-top: 186px;
+    padding-left: 32px;
+}
+.flex{
+    background-color: #FFFFFF40;
+    width: 413px;
+height: 311px;
+margin-top: 0px;
+margin-left: 1250px;
+border-radius: 39px;
+
+}
+.ctrl{
+    display: flex;
+    padding-left: 40px;
+    padding-top: 39px;
+}
+img{
+    border-radius: 500px;
+}
+.tab1{
+    padding-left: 22px;
+    color: white;
+
+}
+.tab2{
+    font-size: large;
+    color: white;
+    text-align: center;
+}
+.tab3{
+    color: white;
+    padding-left: 40px;
+    padding-left: 44px;
+    font-size: large;
+}
+.esc{
+    display: flex;
+    gap: 52px;
+}
+.tab4{
+    padding-top: 41px;
+}
+.b1{
+    border-radius: 500px;
+    margin-left: 65px;
+}
+.nam1{
+    color: white;
+    padding-top: 50px;
+}
+.alt{
+    display: flex;
+    gap: 589px;
+}
+.za{
+    display: flex;
+    gap: 46px;
+    color: white;
+    font-size: larger;
+    padding-top: 60px;
+}
